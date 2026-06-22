@@ -1,0 +1,6 @@
+{
+  "name": "Adam Khoo Trading Strategy Engine",
+  "description": "A production-grade algorithmic trading workspace centered on Adam Khoo's professional trading strategies. It features a high-fidelity interactive simulation engine, position sizing calculator, and modular Python code generator for Backtrader & MetaTrader 5.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
